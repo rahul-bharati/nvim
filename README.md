@@ -60,7 +60,7 @@ Ctrl + Shift + F5
 
 ## 🫶 Credits
 
-- [NvChad](https://github.com/NvChad/NvChadv)
+- [NvChad](https://github.com/NvChad/NvChad)
 - [Everforest](https://github.com/sainnhe/everforest)
 - [GitHub Copilot](https://github.com/zbirenbaum/copilot.lua)
 - [Kitty Terminal](https://sw.kovidgoyal.net/kitty/)
